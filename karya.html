@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Karya — Karya Tulis</title>
+  <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+  <header class="situs">
+    <div class="wadah">
+      <a class="logo" href="index.html" data-nama>Nama Penulis</a>
+      <nav>
+        <a href="index.html">Beranda</a>
+        <a class="aktif" href="karya.html">Karya</a>
+        <a href="tentang.html">Tentang</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="wadah">
+    <section class="hero" style="padding-bottom:0">
+      <h1>Semua karya</h1>
+    </section>
+
+    <div class="alat">
+      <input id="cari" type="search" placeholder="Cari judul atau isi ringkasan…">
+      <select id="jenis">
+        <option value="">Semua jenis</option>
+      </select>
+    </div>
+
+    <div id="daftar-karya"></div>
+  </main>
+
+  <footer class="situs">
+    <div class="wadah">© <span data-tahun></span> <span data-nama></span>. Semua hak cipta dilindungi.</div>
+  </footer>
+
+  <script src="js/karya.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
