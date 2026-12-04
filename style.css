@@ -1,0 +1,167 @@
+/* ====== Pengaturan warna & font (ubah di sini) ====== */
+:root {
+  --latar: #faf7f2;
+  --teks: #2b2622;
+  --teks-lembut: #6b625a;
+  --aksen: #9c4a2f;
+  --garis: #e6dfd4;
+  --kartu: #ffffff;
+  --font-judul: Georgia, "Times New Roman", serif;
+  --font-isi: Georgia, "Times New Roman", serif;
+  --font-ui: system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+
+@media (prefers-color-scheme: dark) {
+  :root {
+    --latar: #1b1917;
+    --teks: #ece6dc;
+    --teks-lembut: #a39a8e;
+    --aksen: #e08a68;
+    --garis: #342f2a;
+    --kartu: #24201d;
+  }
+}
+
+* { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  background: var(--latar);
+  color: var(--teks);
+  font-family: var(--font-isi);
+  line-height: 1.7;
+  font-size: 18px;
+}
+
+a { color: var(--aksen); text-decoration: none; }
+a:hover { text-decoration: underline; }
+
+.wadah { max-width: 720px; margin: 0 auto; padding: 0 20px; }
+
+/* ====== Header & navigasi ====== */
+header.situs {
+  border-bottom: 1px solid var(--garis);
+  padding: 20px 0;
+}
+header.situs .wadah {
+  display: flex;
+  justify-content: space-between;
+  align-items: baseline;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+.logo {
+  font-family: var(--font-judul);
+  font-size: 1.4rem;
+  font-weight: bold;
+  color: var(--teks);
+}
+.logo:hover { text-decoration: none; }
+nav a {
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  margin-left: 18px;
+  color: var(--teks-lembut);
+}
+nav a.aktif, nav a:hover { color: var(--aksen); text-decoration: none; }
+
+/* ====== Beranda ====== */
+.hero { padding: 64px 0 32px; }
+.hero h1 {
+  font-family: var(--font-judul);
+  font-size: 2.4rem;
+  line-height: 1.2;
+  margin: 0 0 16px;
+}
+.hero p { color: var(--teks-lembut); font-size: 1.1rem; margin: 0; }
+
+h2.bagian {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--teks-lembut);
+  margin: 40px 0 16px;
+}
+
+/* ====== Daftar karya ====== */
+.daftar { list-style: none; margin: 0; padding: 0; }
+.kartu {
+  display: block;
+  background: var(--kartu);
+  border: 1px solid var(--garis);
+  border-radius: 10px;
+  padding: 18px 20px;
+  margin-bottom: 14px;
+  color: var(--teks);
+  transition: border-color 0.15s, transform 0.15s;
+}
+.kartu:hover { border-color: var(--aksen); transform: translateY(-1px); text-decoration: none; }
+.kartu h3 { font-family: var(--font-judul); margin: 0 0 6px; font-size: 1.25rem; }
+.kartu p { margin: 0; color: var(--teks-lembut); font-size: 0.98rem; }
+.meta {
+  font-family: var(--font-ui);
+  font-size: 0.8rem;
+  color: var(--teks-lembut);
+  margin-bottom: 6px;
+}
+.label {
+  display: inline-block;
+  padding: 1px 9px;
+  border: 1px solid var(--garis);
+  border-radius: 999px;
+  margin-right: 8px;
+  color: var(--aksen);
+}
+
+/* ====== Filter & pencarian ====== */
+.alat { display: flex; gap: 10px; flex-wrap: wrap; margin: 28px 0 20px; }
+.alat input, .alat select {
+  font-family: var(--font-ui);
+  font-size: 0.95rem;
+  padding: 9px 12px;
+  border: 1px solid var(--garis);
+  border-radius: 8px;
+  background: var(--kartu);
+  color: var(--teks);
+}
+.alat input { flex: 1; min-width: 180px; }
+
+/* ====== Halaman baca ====== */
+article.tulisan { padding: 48px 0 24px; }
+article.tulisan h1 {
+  font-family: var(--font-judul);
+  font-size: 2.2rem;
+  line-height: 1.25;
+  margin: 0 0 8px;
+}
+article.tulisan .meta { margin-bottom: 36px; }
+article.tulisan p { margin: 0 0 1.3em; }
+article.tulisan .puisi p {
+  margin: 0 0 1.6em;
+  line-height: 1.9;
+  white-space: pre-line;
+}
+.kembali { display: inline-block; margin: 28px 0 0; font-family: var(--font-ui); font-size: 0.9rem; }
+
+/* ====== Halaman tentang ====== */
+.tentang { padding: 48px 0; }
+.tentang h1 { font-family: var(--font-judul); font-size: 2rem; margin-top: 0; }
+.kontak a { margin-right: 16px; font-family: var(--font-ui); }
+
+/* ====== Footer ====== */
+footer.situs {
+  border-top: 1px solid var(--garis);
+  margin-top: 64px;
+  padding: 24px 0 40px;
+  font-family: var(--font-ui);
+  font-size: 0.85rem;
+  color: var(--teks-lembut);
+}
+
+@media (max-width: 520px) {
+  body { font-size: 17px; }
+  .hero h1 { font-size: 1.9rem; }
+  article.tulisan h1 { font-size: 1.8rem; }
+  nav a { margin-left: 12px; }
+}
